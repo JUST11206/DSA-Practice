@@ -34,3 +34,8 @@ def submission(i,sum):
 res = submission(5,0)
 # print(res)
 
+def fact(n):
+    if n==0:
+        return 0
+    return fact(n-1)
+print(fact(3)) #output is 0
