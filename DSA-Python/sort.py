@@ -4,8 +4,8 @@ def is_sorted(arr):
             return False
 
     return True
-print(is_sorted([1, 2, 5, 4, 5]))  # True
-print(is_sorted([1, 3, 2, 4, 5]))  # False
+# print(is_sorted([1, 2, 5, 4, 5]))  # True
+# print(is_sorted([1, 3, 2, 4, 5]))  # False
 
 #Bubble sort
 def sorted(arr):
@@ -16,9 +16,9 @@ def sorted(arr):
                 arr[j],arr[j+1] = arr[j+1],arr[j]
     return arr
                 
-print(sorted([1, 3, 2, 4, 5])) 
-print(sorted([1, -3, 2, -4, 5])) 
-print(is_sorted([-4, -3, 1, 2, 5])) #True
+# print(sorted([1, 3, 2, 4, 5])) 
+# print(sorted([1, -3, 2, -4, 5])) 
+# print(is_sorted([-4, -3, 1, 2, 5])) #True
 
 #removes duplicates from zero
 
@@ -32,5 +32,19 @@ def removes_zero(arr):
             nums.append(arr[i])
     return nums+zero
 
-print(removes_zero([1, 0, 0, 4, 2]))
-print(removes_zero([0, 1, 0, 3, 12]))
+# print(removes_zero([1, 0, 0, 4, 2]))
+# print(removes_zero([0, 1, 0, 3, 12]))
+
+#moves zeros without created another array
+def moves(arr):
+    j = 0
+
+    for i in range(len(arr)):
+        if arr[i] != 0:
+            arr[j], arr[i] = arr[i], arr[j]
+            j += 1
+
+    return arr
+
+arr = [0, 1, 0, 3, 12]
+print(moves(arr))
