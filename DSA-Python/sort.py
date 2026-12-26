@@ -47,4 +47,22 @@ def moves(arr):
     return arr
 
 arr = [0, 1, 0, 3, 12]
-print(moves(arr))
+#print(moves(arr))
+
+#removes duplicated from sorted array
+def duplocate(arr):
+    if len(arr) == 0:
+        return []
+    unique = [arr[0]]
+    j = 0
+    for i in range(0,len(arr)):
+        if arr[i] != arr[j]:
+            unique.append(arr[i])
+            j += 1
+    return unique
+
+# print(duplocate([1,2,3,3,4]))
+# print(duplocate([1, 1, 2, 2, 3]))
+# print(duplocate([1, 2, 3, 4]))
+# print(duplocate([5, 5, 5]))
+# print(duplocate([]))
