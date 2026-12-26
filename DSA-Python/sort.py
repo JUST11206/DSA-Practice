@@ -46,5 +46,14 @@ def moves(arr):
 
     return arr
 
+
+
+def moves_zero(arr):
+    f = 0
+    for i in range(len(arr)):
+        if arr[i] != 0:
+            arr[f],arr[i] = arr[i],arr[f]
+            f += 1
+    return arr
 arr = [0, 1, 0, 3, 12]
-print(moves(arr))
+print(moves_zero(arr))
