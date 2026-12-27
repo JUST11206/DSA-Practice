@@ -14,11 +14,14 @@ arr = [1,2, 3, 4, 5] # [2,3,4,5,1]
 #left rotate
 
 def l_rotate(arr,k):
+    if len(arr) == 0:
+        return arr
+    k = k % len(arr) #handle rotation 
     for i in range(k):
         for j in range(len(arr)-1):
             arr[j], arr[j+1] = arr[j+1],arr[j]
     return arr
 arr = [1,2, 3, 4, 5]
-k = 2
+k = 8
 
 print(l_rotate(arr,k))
