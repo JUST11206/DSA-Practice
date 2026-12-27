@@ -27,7 +27,7 @@ k = 8
 # print(l_rotate(arr,k))
 
 #linear search 
-def search(arr,taeget):
+def search(arr,target):
     for i in range(len(arr)):
         if arr[i] == target:
             return i
