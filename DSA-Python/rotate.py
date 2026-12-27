@@ -24,4 +24,16 @@ def l_rotate(arr,k):
 arr = [1,2, 3, 4, 5]
 k = 8
 
-print(l_rotate(arr,k))
+# print(l_rotate(arr,k))
+
+#linear search 
+def search(arr,taeget):
+    for i in range(len(arr)):
+        if arr[i] == target:
+            return i
+    return -1
+
+
+arr = [10, 25, 30, 45, 50]
+target = 30
+print(search(arr,target))
