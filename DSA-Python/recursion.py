@@ -38,4 +38,32 @@ def fact(n):
     if n==0:
         return 0
     return fact(n-1)
-print(fact(3)) #output is 0
+# print(fact(3)) #output is 0
+
+#reverse array using recursion
+
+
+
+def reverse(arr):
+    low = 0
+    high = len(arr)-1
+    while low < high:
+        arr[low] ,arr[high] = arr[high],arr[low]
+        low += 1
+        high -= 1
+    return arr
+
+arr = [1,2,3,4,5]
+print(reverse(arr)) #none ?
+
+
+arr = [1,2,3,4,5]
+def revers(arr,i,j):
+    if i>=j:
+        return arr
+    arr[i],arr[j] = arr[j],arr[i]
+    return revers(arr,i+1,j-1)
+
+print(revers(arr,0,4))
+
+    
